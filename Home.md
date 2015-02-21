@@ -4,6 +4,7 @@ This is indended to ease your life a bit and give you pointers on how to get a c
 
 ## LaTeX
 On the following pages you find quick first aid and advice regarding common tasks related to the course slides.
+* [[LaTeX: Common mistakes]]
 * [[LaTeX: Urls in frames]]
 * [[LaTeX: Including source code]]
 * [[LaTeX: A subject that spans multiple frames]]
